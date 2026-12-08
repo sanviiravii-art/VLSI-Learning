@@ -1,2 +1,1 @@
-# My-First-Project
-VLSI-learning
+# VLSI-Learning
